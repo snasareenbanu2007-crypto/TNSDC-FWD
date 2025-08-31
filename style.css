@@ -1,0 +1,106 @@
+<style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Cambria', serif;
+      background: linear-gradient(135deg, black, blue);
+      color: white; /* Changed text color */
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 3rem 2rem;
+      color: white;
+      border-radius: 0 0 20px 20px;
+      position: relative;
+    }
+
+    .header-content {
+      max-width: 70%;
+      margin-left: 2rem;
+    }
+    .header-content h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+    }
+    .header-content p {
+      font-size: 1.1rem;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.1); /* transparent box */
+      padding: 2rem;
+      margin-top: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      color: white;
+    }
+
+    h2 {
+      color: #ffd700; /* gold color headings */
+      margin-bottom: 1rem;
+    }
+
+    /* Simpler Skills Style */
+    .skills-list {
+      list-style: none;
+      padding-left: 0;
+    }
+    .skills-list li {
+      background: rgba(255,255,255,0.15);
+      padding: 0.7rem 1rem;
+      margin: 0.5rem 0;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      transition: background 0.3s;
+    }
+    .skills-list li:hover {
+      background: rgba(255,255,255,0.3);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #64399c;
+      color: white;
+      margin-top: 3rem;
+    }
+
+    .dark-mode {
+      background-color: #121212;
+      color: #f5f5f5;
+    }
+    .dark-mode section {
+      background-color: #1e1e1e;
+      color: #f5f5f5;
+    }
+    .dark-mode header {
+      background: linear-gradient(135deg, #000000, #2a2a2a);
+    }
+    .dark-toggle {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      background: #fff;
+      border: none;
+      padding: 0.5rem 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+      color: #2a5298;
+    }
+    .dark-mode .dark-toggle {
+      background: #444;
+      color: #fff;
+    }
+  </style>
